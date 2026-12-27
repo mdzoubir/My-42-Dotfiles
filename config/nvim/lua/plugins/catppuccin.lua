@@ -5,14 +5,12 @@ return {
     priority = 1000,
     opts = {
       flavour = "mocha",
+      transparent_background = true,
+      float = { transparent = true },
     },
   },
-
   {
     "LazyVim/LazyVim",
-    opts = {
-      flavour = "mocha",
-      transparent_background = true,
-    },
+    opts = { colorscheme = "catppuccin-mocha" },
   },
 }
