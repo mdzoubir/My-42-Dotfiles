@@ -1,0 +1,23 @@
+[project]
+name = "nvim"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "mzoubir", email = "mzoubir@student.1337.ma" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+nvim = "nvim:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "flake8>=7.5.0",
+    "mypy>=2.4.1",
+]
